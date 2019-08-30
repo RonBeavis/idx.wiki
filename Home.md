@@ -7,7 +7,7 @@ The following packages must be installed in Python 3:
     ujson; and
     scipy.
 
-To demo the software use <a href="http://thegpm.org/idx" target="_blank">the demo site</a>, hosted by the GPM. You will need an MGF format file of data from a proteomics experiment using a mass spectrometer that has parent ion mass resolution &lte; 20 ppm.
+To demo the software use <a href="http://thegpm.org/idx" target="_blank">the demo site</a>, hosted by the GPM. You will need an MGF format file of data from a proteomics experiment using a mass spectrometer that has parent ion mass resolution ≤ 20 ppm.
 
 ## Oddities.
 
