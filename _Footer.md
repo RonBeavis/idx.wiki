@@ -1,1 +1,1 @@
-Copyright © 2019, Ronald C. Beavis
+Copyright © 2019 Ronald C. Beavis, all rights reserved
