@@ -1,4 +1,13 @@
-Welcome to the idx wiki!
+### Introduction
+
+idX is project to try to develop a relatively simple search engine to identify peptides based on MS/MS signals, based on lessons learned from developing σε.π. The project is written in Python 3, with the intent of keeping the code straightforward enough to be used for tutorial purposes.
+
+The following packages must be installed in Python 3:
+
+    ujson; and
+    scipy.
+
+To demo the software use <a href="http://thegpm.org/idx" target="_blank">the demo site</a>, hosted by the GPM. You will need an MGF format file of data from a proteomics experiment using a mass spectrometer that has parent ion mass resolution &lte; 20 ppm.
 
 ## Oddities.
 
