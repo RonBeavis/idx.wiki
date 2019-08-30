@@ -1,6 +1,6 @@
 ### Introduction
 
-idX is project to try to develop a relatively simple search engine to identify peptides based on MS/MS signals, based on lessons learned from developing σε.π. The project is written in Python 3, with the intent of keeping the code straightforward enough to be used for tutorial purposes.
+idX is project to try to develop a relatively simple search engine to identify peptides based on MS/MS signals, based on lessons learned from developing the first generation of kernel-based algorithms, σε.π. The project is written in Python 3, with the intent of keeping the code straightforward enough to be used for both research and tutorial purposes.
 
 The following packages must be installed in Python 3:
 
